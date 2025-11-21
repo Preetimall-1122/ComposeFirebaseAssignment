@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">फ़ायरबेस असाइनमेंट लिखें</string>
+    <string name="measurement_text">माप</string>
+    <string name="sign_In_with_google_button">साथ</string>
+    <string name="loading_state">लोड हो रहा है..</string>
+    <string name="continue_without_login_button">बिना लॉगिन के जारी रखें</string>
+    <string name="measure_progress_not_perfection_text">प्रगति को मापें, पूर्णता को नहीं</string>
+</resources>

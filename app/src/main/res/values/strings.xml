@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ComposeFirebaseAssignment</string>
+    <string name="measurement_text">Measurement</string>
+    <string name="sign_In_with_google_button">Sign In With Google</string>
+    <string name="loading_state">Loading..</string>
+    <string name="continue_without_login_button">Continue Without Login</string>
+    <string name="measure_progress_not_perfection_text">Measure Progress Not Perfection</string>
+</resources>
